@@ -39,7 +39,7 @@
     "@ordermentum/lunartick": "^0.0.19",
     "@steveojs/scheduler-sequelize": "*",
     "config": "^3.3.7",
-    "cron-parser": "^3.5.0",
+    "cron-parser": "^5.0.0",
     "moment-timezone": "^0.6.0",
     "pg": "^8.6.0",
     "pino": "^10.3.1",
